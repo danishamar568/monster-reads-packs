@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "id": "anatomy-skeleton",
+ "version": "2.2026-12-23",
+ "seq": 2,
+ "title": "3D body: bones",
+ "kind": "anatomy3d",
+ "description": "240 named parts from BodyParts3D, to turn, zoom, name, peel and cut. For learning, not for diagnosis.",
+ "source": "BodyParts3D 4.0, polygon reduction 99% (isa_BP3D_4.0_obj_99.zip); names as each model file gives them (17 files have none: their narrowest concept’s name)",
+ "licence": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+ "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International. Changes: Meshes thinned to fewer triangles, rounded to 0.1 mm and stored in a compact form, turned Y-up; pieces of one named structure joined; grouped by body region, tissue and depth (worked out from the shapes). Names are unchanged, except that the left and the right of these pairs were the wrong way round and are put right: ascending lumbar vein, brachium of superior colliculus, flexor pollicis brevis, middle pharyngeal constrictor.",
+ "homepage": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+ "app": {
+  "minCode": 46
+ },
+ "files": [
+  {
+   "path": "parts.json",
+   "sha256": "839c788b87e60f0b6dce07739af1fa72feca0de40bd4de63a3ccbe5b61b80064",
+   "bytes": 31749,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/anatomy-skeleton-2/parts.json"
+  },
+  {
+   "path": "meshes.bin.z",
+   "sha256": "b68f231290affb59738fa81754526e7fec4334c196ac65393d137fe2d4107cfc",
+   "bytes": 1247430,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/anatomy-skeleton-2/meshes.bin.z"
+  }
+ ]
+}
