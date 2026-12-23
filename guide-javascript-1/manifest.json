@@ -1,0 +1,168 @@
+{
+ "schema": 1,
+ "id": "guide-javascript",
+ "version": "1.2026-12-23",
+ "seq": 1,
+ "title": "Guide: JavaScript",
+ "kind": "academic",
+ "description": "963 pages to look things up without internet.",
+ "source": "MDN Web Docs (github.com/mdn/content)",
+ "licence": "CC BY-SA 2.5 (code samples CC0)",
+ "attribution": "MDN Web Docs by Mozilla Contributors. Shortened and laid out for the app. The licence stands in full on the last page.",
+ "homepage": "https://developer.mozilla.org/",
+ "app": {
+  "minCode": 48
+ },
+ "files": [
+  {
+   "path": "guide.json.z",
+   "sha256": "503660fb3165aeb9ec9d95a08bccfb2165df57dd53d5864d6a473216f10d0b1f",
+   "bytes": 26658,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-javascript-1/guide.json.z"
+  },
+  {
+   "path": "chunk-0.z",
+   "sha256": "50bf5fa0b7347d531694d7143763f4975d35f86bfd8773d255fc45d511a6f907",
+   "bytes": 47615,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-javascript-1/chunk-0.z"
+  },
+  {
+   "path": "chunk-1.z",
+   "sha256": "575980fa9df2ccfd1c609674edb61fdca85aeee1df75ed6107746237c810833e",
+   "bytes": 46445,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-javascript-1/chunk-1.z"
+  },
+  {
+   "path": "chunk-2.z",
+   "sha256": "1b4ee13fcee1efd9d4f9d7ca10557d52c1262ba9006fe0d59c8f40bd0dd98fff",
+   "bytes": 38763,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-javascript-1/chunk-2.z"
+  },
+  {
+   "path": "chunk-3.z",
+   "sha256": "f07116fd0dffe19df0a7ee39cc129b2bb231c8483776603d7244308750241ac1",
+   "bytes": 47721,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-javascript-1/chunk-3.z"
+  },
+  {
+   "path": "chunk-4.z",
+   "sha256": "8b5cdad9a788a5fa26b3b5e9ef661b2798cb7a8268b5ff5f25d685d33180c85f",
+   "bytes": 47901,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-javascript-1/chunk-4.z"
+  },
+  {
+   "path": "chunk-5.z",
+   "sha256": "5df1e0588cbcefb8b71512b58225b21df0a5b288f8d0807919a1fd0f893841fa",
+   "bytes": 47412,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-javascript-1/chunk-5.z"
+  },
+  {
+   "path": "chunk-6.z",
+   "sha256": "62380fce2cf88692d9e7a9851fbe46a9140e1696a733b790e496f2cdff3ed943",
+   "bytes": 45442,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-javascript-1/chunk-6.z"
+  },
+  {
+   "path": "chunk-7.z",
+   "sha256": "112b9c13e1b29a24af42a7e17129a90443f6c7d5388e6c95d1f65c2047d1a668",
+   "bytes": 56530,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-javascript-1/chunk-7.z"
+  },
+  {
+   "path": "chunk-8.z",
+   "sha256": "fc11aaaaab6b0690501d8165a65fdb93f5d7a3f391acd5d7d613f309175e4b17",
+   "bytes": 45938,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-javascript-1/chunk-8.z"
+  },
+  {
+   "path": "chunk-9.z",
+   "sha256": "7372fd39d361d0f0dcef0635f0c9e27279197bdfbde6a44c254397489cd03d78",
+   "bytes": 43844,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-javascript-1/chunk-9.z"
+  },
+  {
+   "path": "chunk-10.z",
+   "sha256": "dfd45d505321a6e8a39aea7e572502b7b9312807f270d3450ffe49b3791d6de9",
+   "bytes": 48395,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-javascript-1/chunk-10.z"
+  },
+  {
+   "path": "chunk-11.z",
+   "sha256": "093eecdd519aa7c5d9e5582c6f856d9cd852fbcc933398c410368899e3bfd153",
+   "bytes": 46561,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-javascript-1/chunk-11.z"
+  },
+  {
+   "path": "chunk-12.z",
+   "sha256": "c75ac83712ce36e12e04d73e6466e12cc590d8c6861288f6feafdcabd742842c",
+   "bytes": 50930,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-javascript-1/chunk-12.z"
+  },
+  {
+   "path": "chunk-13.z",
+   "sha256": "92fce08c8e1816e24d9a8acb349f56852de90dfbddc9c0a1a50401831c703789",
+   "bytes": 57156,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-javascript-1/chunk-13.z"
+  },
+  {
+   "path": "chunk-14.z",
+   "sha256": "74254c4b024b4261bd3f9f10f18e0ff53a3378b435941dd3c576ce90eda09f65",
+   "bytes": 60056,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-javascript-1/chunk-14.z"
+  },
+  {
+   "path": "chunk-15.z",
+   "sha256": "59cc06f37e78bed458893aebf9a5388004bd652be15af0e95df1d371e10d16e0",
+   "bytes": 59916,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-javascript-1/chunk-15.z"
+  },
+  {
+   "path": "chunk-16.z",
+   "sha256": "e2beffb55591c1bc05f6f90857259ac8e994f8de0560c1d7986a8781a7176ec4",
+   "bytes": 48123,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-javascript-1/chunk-16.z"
+  },
+  {
+   "path": "chunk-17.z",
+   "sha256": "d8832f96de9b808b8e4da32dc518eeba52b549d6dc07856eb3a3abb3e68ca426",
+   "bytes": 53724,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-javascript-1/chunk-17.z"
+  },
+  {
+   "path": "chunk-18.z",
+   "sha256": "258b1c6c516fd937c3ce28af2ce15955b1ca53e53552c8e62ef7a6d2859588e7",
+   "bytes": 70945,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-javascript-1/chunk-18.z"
+  },
+  {
+   "path": "chunk-19.z",
+   "sha256": "f7e2e7a4b66afe173e7a8dd552fea7889aaf3c3437a38d1abffaae2290ff4653",
+   "bytes": 67509,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-javascript-1/chunk-19.z"
+  },
+  {
+   "path": "chunk-20.z",
+   "sha256": "0cfe27a6c46fcef79735c7c8744a1aa658389b10074eb0970b1b26a0b5915321",
+   "bytes": 75622,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-javascript-1/chunk-20.z"
+  },
+  {
+   "path": "chunk-21.z",
+   "sha256": "3afb92f51f280054b419bb7b83ec89195d7ab52715ed0148b05c35a291227466",
+   "bytes": 61428,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-javascript-1/chunk-21.z"
+  },
+  {
+   "path": "chunk-22.z",
+   "sha256": "494805dde98c1e37c55ce34bd3ef136c06ce82c30139eaf62ba34bc0405080e2",
+   "bytes": 69389,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-javascript-1/chunk-22.z"
+  },
+  {
+   "path": "chunk-23.z",
+   "sha256": "f21111b5589e44ef733516116ace0b211d52dd55667d59ecb349d2ca2d1e29f7",
+   "bytes": 54568,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-javascript-1/chunk-23.z"
+  }
+ ]
+}

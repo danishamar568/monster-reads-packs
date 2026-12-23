@@ -1,0 +1,174 @@
+{
+ "schema": 1,
+ "id": "guide-commands",
+ "version": "1.2026-12-23",
+ "seq": 1,
+ "title": "Guide: Commands",
+ "kind": "academic",
+ "description": "7653 pages to look things up without internet.",
+ "source": "tldr pages (github.com/tldr-pages/tldr)",
+ "licence": "CC BY 4.0",
+ "attribution": "tldr pages by the tldr-pages team and contributors. Laid out for the app. The licence stands in full on the last page.",
+ "homepage": "https://tldr.sh",
+ "app": {
+  "minCode": 48
+ },
+ "files": [
+  {
+   "path": "guide.json.z",
+   "sha256": "b561a721c39f76ab389a6906d98fd1b3b72f03898ca4b5b8322ed98c1fa7ff8f",
+   "bytes": 129805,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-commands-1/guide.json.z"
+  },
+  {
+   "path": "chunk-0.z",
+   "sha256": "f1824a15d36534bbe64bb96e13d68b289e07e087b23695e3a1e2066a27b32cab",
+   "bytes": 49400,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-commands-1/chunk-0.z"
+  },
+  {
+   "path": "chunk-1.z",
+   "sha256": "04790165c673c5456724c44612b6ce89b5c60b068db84686f2368b3fecce4b77",
+   "bytes": 52728,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-commands-1/chunk-1.z"
+  },
+  {
+   "path": "chunk-2.z",
+   "sha256": "5dfc1b1ac9d650d8e4b85dc7db6ee8c21eeeb662c04311ac1f9228416249c4f7",
+   "bytes": 53657,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-commands-1/chunk-2.z"
+  },
+  {
+   "path": "chunk-3.z",
+   "sha256": "b2e419a5ed3068c77a802d416d01992acf9d71d532fe4d8ce013d568e9549ca6",
+   "bytes": 49208,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-commands-1/chunk-3.z"
+  },
+  {
+   "path": "chunk-4.z",
+   "sha256": "a8437821312bc8cef381a7d826602ee65a55d5d323b7bcf0a6c237d2955757ed",
+   "bytes": 51317,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-commands-1/chunk-4.z"
+  },
+  {
+   "path": "chunk-5.z",
+   "sha256": "438c7ffce04f73ce7bdc3b0736e9974de63118f72a5418d3c650409f701890a5",
+   "bytes": 48639,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-commands-1/chunk-5.z"
+  },
+  {
+   "path": "chunk-6.z",
+   "sha256": "036560922e2bbc6965e95ad935e449c4cbe7c885f67f1ba70883e1d4b711a792",
+   "bytes": 52697,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-commands-1/chunk-6.z"
+  },
+  {
+   "path": "chunk-7.z",
+   "sha256": "1dc11772c0851e6b80489b1f3bbd369aa05f61d6f5c2a59f5e31c14419ab9c66",
+   "bytes": 47649,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-commands-1/chunk-7.z"
+  },
+  {
+   "path": "chunk-8.z",
+   "sha256": "5c86431a9a2dd5c441dbc67bd4fc53de15a3c86fd7be19337e5dfa26c2c9cf73",
+   "bytes": 54643,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-commands-1/chunk-8.z"
+  },
+  {
+   "path": "chunk-9.z",
+   "sha256": "53530fd86fbcae6b6c7861f3d18fa308953d49eaab8ef68b6e0761a81d7a64b6",
+   "bytes": 51019,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-commands-1/chunk-9.z"
+  },
+  {
+   "path": "chunk-10.z",
+   "sha256": "8fea99444d0b7fa7cfa61baa1d259aef9c6e1a441d9da86339785540e19c3c87",
+   "bytes": 47995,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-commands-1/chunk-10.z"
+  },
+  {
+   "path": "chunk-11.z",
+   "sha256": "cccda945fe5aaf35dd54d3076705569bd048cd51c7311df6589e31e53b6d17ee",
+   "bytes": 47132,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-commands-1/chunk-11.z"
+  },
+  {
+   "path": "chunk-12.z",
+   "sha256": "860dc3a4d833f58f064a8ad2a0b4992c03a103cd9b301f2b110c14ca4e412201",
+   "bytes": 53908,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-commands-1/chunk-12.z"
+  },
+  {
+   "path": "chunk-13.z",
+   "sha256": "2d353898a261a810cdb0180f57ce7b74746b4652522532d34a0fb8082b5794db",
+   "bytes": 52092,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-commands-1/chunk-13.z"
+  },
+  {
+   "path": "chunk-14.z",
+   "sha256": "cd2bef441027093bf9f1531116b7a3fecfa95ee9cdc8ab4eab073323f29a7f8a",
+   "bytes": 52905,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-commands-1/chunk-14.z"
+  },
+  {
+   "path": "chunk-15.z",
+   "sha256": "975e3bd015830bac35ba0f5ec027bd348671a64bc3e63ecbdade0aba4249c1de",
+   "bytes": 51956,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-commands-1/chunk-15.z"
+  },
+  {
+   "path": "chunk-16.z",
+   "sha256": "4edfdedeed4f866be73606fcec4397751304d0143f937bd471b5a05673067121",
+   "bytes": 48899,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-commands-1/chunk-16.z"
+  },
+  {
+   "path": "chunk-17.z",
+   "sha256": "9f16386b7fe0488744f3634bf453b38af921fad24f0d469458476580bccc750f",
+   "bytes": 52899,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-commands-1/chunk-17.z"
+  },
+  {
+   "path": "chunk-18.z",
+   "sha256": "21f8a3aaf37a7ac86fa12b367bb5459fdc4be0f07ef2a1f58c7245b52926b95a",
+   "bytes": 50171,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-commands-1/chunk-18.z"
+  },
+  {
+   "path": "chunk-19.z",
+   "sha256": "417be25c3801435ae5c76281fbb51db5606b273ed11e680ca99c550ff1e2f08c",
+   "bytes": 50617,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-commands-1/chunk-19.z"
+  },
+  {
+   "path": "chunk-20.z",
+   "sha256": "fd684b99705a6cf197f7531fca218f82b6d5f024a378263b84f96de681338472",
+   "bytes": 51364,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-commands-1/chunk-20.z"
+  },
+  {
+   "path": "chunk-21.z",
+   "sha256": "dcaa3aff3d71992e904fad22a52e045f142117526c861ba44a621c3afb4b60f8",
+   "bytes": 49340,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-commands-1/chunk-21.z"
+  },
+  {
+   "path": "chunk-22.z",
+   "sha256": "d18f73da17545a3fde436f67feadb0c0b5bc56917fa1bdc0fd44ddfec683d76d",
+   "bytes": 51355,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-commands-1/chunk-22.z"
+  },
+  {
+   "path": "chunk-23.z",
+   "sha256": "daa486efc6626c3a12600d516f626fc63821c5a5f805a7f22e15d9be993d35a4",
+   "bytes": 48050,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-commands-1/chunk-23.z"
+  },
+  {
+   "path": "chunk-24.z",
+   "sha256": "eb22ddcd1eea5d85dcc9761bee7ef87af287d5924313e2f6edfebb03bed0cac3",
+   "bytes": 13470,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-commands-1/chunk-24.z"
+  }
+ ]
+}

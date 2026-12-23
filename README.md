@@ -9,6 +9,11 @@ Study packs for the Monster Reads app. The app downloads them when you ask for o
 | [3D body: blood vessels](anatomy-vessels-1) | 640 arteries and veins | 2.2 MB | CC BY 4.0 |
 | [3D body: organs](anatomy-organs-1) | heart, airways, gut, liver, kidneys, glands, teeth: 183 parts | 1.2 MB | CC BY 4.0 |
 | [3D body: brain and eyes](anatomy-nerves-1) | 163 parts | 1.3 MB | CC BY 4.0 |
+| [Guide: Python](guide-python-1) | Python 3.14: the language, its library, the tutorial, how-tos and questions | 2.6 MB | PSF License; code examples also 0BSD |
+| [Guide: NumPy, pandas, Matplotlib](guide-data-1) | 2,000 functions with examples, from their own docstrings | 1.1 MB | BSD-3-Clause; Matplotlib licence |
+| [Guide: JavaScript](guide-javascript-1) | the language and a course, from MDN | 1.3 MB | CC BY-SA 2.5; code samples CC0 |
+| [Guide: HTML and CSS](guide-web-1) | every element and property, from MDN | 2.3 MB | CC BY-SA 2.5; code samples CC0 |
+| [Guide: Commands](guide-commands-1) | 7,600 commands by example, from tldr pages | 1.4 MB | CC BY 4.0 |
 
 For learning, not for diagnosis.
 
@@ -29,6 +34,17 @@ Changes made for the app:
 - All other names are unchanged.
 
 BodyParts3D 4.0 doesn't have every structure. Missing, for example: latissimus dorsi, the inner belly muscles, the muscles of the face and of chewing, the outside of the lungs, the thyroid, the spinal cord and most nerves.
+
+## Where the guides come from
+
+Each guide is reduced to plain text, tables and code and packed so that one page can be read without the rest. The full licence, and who wrote it, stand on the last page of each guide.
+
+- **Python**: Python’s own documentation, © 2001 Python Software Foundation. Made from the sources of Python 3.14.2 (https://github.com/python/cpython). Left out: the parts about C, installing and what’s new, and pictures. Licence: https://docs.python.org/3/license.html
+- **NumPy, pandas, Matplotlib**: the docstrings of NumPy 2.4.6 (© NumPy Developers), pandas 3.0.2 (© AQR Capital Management, LLC, Lambda Foundry, Inc. and PyData Development Team, and open source contributors) and Matplotlib 3.10.8 (© Matplotlib Development Team). Their licences are in the guide in full.
+- **JavaScript**, **HTML and CSS**: MDN Web Docs by Mozilla Contributors (https://github.com/mdn/content), CC BY-SA 2.5 (https://creativecommons.org/licenses/by-sa/2.5/). These two guides are shared under the same licence. Changes: live examples, browser tables, specifications and pictures are left out; some marks are said in words. Every page links to the page it comes from.
+- **Commands**: tldr pages, © 2014 to today the tldr-pages team and contributors (https://github.com/tldr-pages/tldr), CC BY 4.0. Changes: laid out for the app; the long form of options is shown.
+
+A guide is `guide.json.z` (its list of pages and names) and `chunk-N.z` (the pages), both raw deflate of JSON.
 
 ## How the app checks a pack
 
