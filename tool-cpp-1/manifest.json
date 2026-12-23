@@ -1,0 +1,54 @@
+{
+ "schema": 1,
+ "id": "tool-cpp",
+ "version": "1.2026-12-23",
+ "seq": 1,
+ "title": "C++",
+ "kind": "academic",
+ "description": "A real C and C++ compiler: write a program and run it without internet.",
+ "source": "LLVM 22 (llvm.org), built to WebAssembly by YoWASP (yowasp.org); libc++ 22.1.6 built with exceptions; wasi-libc",
+ "licence": "Apache-2.0 WITH LLVM-exception; MIT and others for the C library",
+ "attribution": "Clang, LLD and libc++ by the LLVM Project, packaged for WebAssembly by YoWASP; C library: wasi-libc and musl. The licences stand in full in licences.txt.",
+ "homepage": "https://yowasp.org",
+ "app": {
+  "minCode": 48
+ },
+ "files": [
+  {
+   "path": "clang.z",
+   "sha256": "f6e4a39b8d02bae8c8af2bb08421c13d5724cdb5ddad3b560abc57aa502688ff",
+   "bytes": 22504373,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/tool-cpp-1/clang.z"
+  },
+  {
+   "path": "clang2.z",
+   "sha256": "6e6cd367cfe7080efd4793a49e38b29c0e483ad8861f4b64ac36b79ccbedd8f8",
+   "bytes": 13719,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/tool-cpp-1/clang2.z"
+  },
+  {
+   "path": "clang3.z",
+   "sha256": "07665cbd8ef49edbc2ac1f50c4ea8d08a1f34fef98c7e7ab8f8b7bbec8c17f3c",
+   "bytes": 1572,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/tool-cpp-1/clang3.z"
+  },
+  {
+   "path": "clang4.z",
+   "sha256": "a7aefc3dd7168f2cd1b8751920c5092ea42034244b1c70df93ae0e1f03695ad2",
+   "bytes": 449,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/tool-cpp-1/clang4.z"
+  },
+  {
+   "path": "usr.z",
+   "sha256": "ee7f94dab5b681502fdd8f4260323a164de4e66cf38d709836ccf65cf94a1e3b",
+   "bytes": 17088908,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/tool-cpp-1/usr.z"
+  },
+  {
+   "path": "licences.txt",
+   "sha256": "d49b3a49003e9e3ae94e7c95873982422ac5d91f0a320bac58386126d2213b94",
+   "bytes": 38111,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/tool-cpp-1/licences.txt"
+  }
+ ]
+}

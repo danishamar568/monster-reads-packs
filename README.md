@@ -14,6 +14,7 @@ Study packs for the Monster Reads app. The app downloads them when you ask for o
 | [Guide: JavaScript](guide-javascript-1) | the language and a course, from MDN | 1.3 MB | CC BY-SA 2.5; code samples CC0 |
 | [Guide: HTML and CSS](guide-web-1) | every element and property, from MDN | 2.3 MB | CC BY-SA 2.5; code samples CC0 |
 | [Guide: Commands](guide-commands-1) | 7,600 commands by example, from tldr pages | 1.4 MB | CC BY 4.0 |
+| [C++](tool-cpp-1) | a real C and C++ compiler that runs on the phone, without internet | 40 MB | Apache-2.0 WITH LLVM-exception; MIT and others for the C library |
 
 For learning, not for diagnosis.
 
@@ -45,6 +46,20 @@ Each guide is reduced to plain text, tables and code and packed so that one page
 - **Commands**: tldr pages, © 2014 to today the tldr-pages team and contributors (https://github.com/tldr-pages/tldr), CC BY 4.0. Changes: laid out for the app; the long form of options is shown.
 
 A guide is `guide.json.z` (its list of pages and names) and `chunk-N.z` (the pages), both raw deflate of JSON.
+
+## Where the C++ compiler comes from
+
+- **Clang, LLD, libc++, libc++abi, libunwind and compiler-rt** by the LLVM Project (https://llvm.org), version 22, built to WebAssembly by YoWASP (https://yowasp.org, npm package `@yowasp/clang` 22.0.0-git20695-13).
+- **The C library**: wasi-libc (https://github.com/WebAssembly/wasi-libc), with musl and others inside.
+
+Changes made for the app:
+
+- libc++, libc++abi and libunwind were built again from the same LLVM sources, this time with exceptions, so that `throw` and `catch` work.
+- Files that a small program never needs were left out.
+- `<bits/stdc++.h>` was added, and the usual headers were read once in advance (`all.pch`).
+- `start.o` is new. It says in plain words which exception nobody caught, and what clang's own checks found: a null pointer, a place outside an array, a number too large.
+
+All licences stand in full in `tool-cpp-1/licences.txt`. The `.z` files are raw deflate.
 
 ## How the app checks a pack
 
