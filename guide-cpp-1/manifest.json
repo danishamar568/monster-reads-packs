@@ -1,0 +1,90 @@
+{
+ "schema": 1,
+ "id": "guide-cpp",
+ "version": "1.2026-12-23",
+ "seq": 1,
+ "title": "Guide: C and C++",
+ "kind": "academic",
+ "description": "522 pages to look things up without internet.",
+ "source": "Own pages; github.com/AnthonyCalandra/modern-cpp-features; Linux man-pages 5.14 (github.com/mkerrisk/man-pages)",
+ "licence": "CC BY 4.0; MIT; the notices of the Linux man-pages (all in full on the last page)",
+ "attribution": "C++ pages by Monster Reads; “modern C++ features” by Anthony Calandra and contributors; Linux man-pages by their authors. The licence stands in full on the last page.",
+ "homepage": "https://www.kernel.org/doc/man-pages/",
+ "app": {
+  "minCode": 48
+ },
+ "files": [
+  {
+   "path": "guide.json.z",
+   "sha256": "16e0ac6e2231aa3d509c9aba657c78074fcebce9992d56f7e6b7bb5f22749cba",
+   "bytes": 17162,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-cpp-1/guide.json.z"
+  },
+  {
+   "path": "chunk-0.z",
+   "sha256": "ffef852b358b9bae3cbe861134d9d7f27220ff4fdea547b12b256183e089a002",
+   "bytes": 62982,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-cpp-1/chunk-0.z"
+  },
+  {
+   "path": "chunk-1.z",
+   "sha256": "d259e9f263d7dc81cc89dd2fbac6e4cb78a6df34a8923a73a11ca5334ffc6661",
+   "bytes": 57591,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-cpp-1/chunk-1.z"
+  },
+  {
+   "path": "chunk-2.z",
+   "sha256": "1bd0e93159dea1b3ad1b22e5ddf825960dcb16d3b48b64af84953d817612bdbf",
+   "bytes": 63177,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-cpp-1/chunk-2.z"
+  },
+  {
+   "path": "chunk-3.z",
+   "sha256": "3822fa74b25b5d177e869ec1f58ac63da7927c0d2b71280e03343d4afb39b3ec",
+   "bytes": 64767,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-cpp-1/chunk-3.z"
+  },
+  {
+   "path": "chunk-4.z",
+   "sha256": "a342470e22f63a99907f3b795bcd198a47524c5e5f9440e1d615f310a22232d1",
+   "bytes": 62679,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-cpp-1/chunk-4.z"
+  },
+  {
+   "path": "chunk-5.z",
+   "sha256": "e6145085b874568177483c45e9824902a6da4fdae6a377dc257447e04af5e018",
+   "bytes": 64673,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-cpp-1/chunk-5.z"
+  },
+  {
+   "path": "chunk-6.z",
+   "sha256": "031f2adf092e1dad9f18275f4c7070fd7a887367852ba765bd914d58a1d6c862",
+   "bytes": 61662,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-cpp-1/chunk-6.z"
+  },
+  {
+   "path": "chunk-7.z",
+   "sha256": "995ac24a1c6c0c20759306e7a95550f9edbb0f5782c5ddba8530796bb91d52b2",
+   "bytes": 63146,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-cpp-1/chunk-7.z"
+  },
+  {
+   "path": "chunk-8.z",
+   "sha256": "ba14cc74922303fb7a77f6dfabc012afa3679f755220ceee69125014e17b42ed",
+   "bytes": 63320,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-cpp-1/chunk-8.z"
+  },
+  {
+   "path": "chunk-9.z",
+   "sha256": "c3f1e86fcb1e1ff4e1ed0fe4d020f7f2070825c6398672a414d4e78893817d31",
+   "bytes": 66747,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-cpp-1/chunk-9.z"
+  },
+  {
+   "path": "chunk-10.z",
+   "sha256": "c59cbb89edb1e2d8213ab3dafe7012bcc610963588e19602bf7c2d9e6eac7099",
+   "bytes": 60637,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/guide-cpp-1/chunk-10.z"
+  }
+ ]
+}

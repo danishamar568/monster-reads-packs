@@ -14,6 +14,7 @@ Study packs for the Monster Reads app. The app downloads them when you ask for o
 | [Guide: JavaScript](guide-javascript-1) | the language and a course, from MDN | 1.3 MB | CC BY-SA 2.5; code samples CC0 |
 | [Guide: HTML and CSS](guide-web-1) | every element and property, from MDN | 2.3 MB | CC BY-SA 2.5; code samples CC0 |
 | [Guide: Commands](guide-commands-1) | 7,600 commands by example, from tldr pages | 1.4 MB | CC BY 4.0 |
+| [Guide: C and C++](guide-cpp-1) | The C++ library by example, C++ since 2011, the C library and Linux calls: 520 pages | 0.7 MB | CC BY 4.0 (own pages), MIT, the notices of the Linux man-pages |
 | [C++](tool-cpp-1) | a real C and C++ compiler that runs on the phone, without internet | 40 MB | Apache-2.0 WITH LLVM-exception; MIT and others for the C library |
 
 For learning, not for diagnosis.
