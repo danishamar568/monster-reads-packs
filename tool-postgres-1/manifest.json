@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "id": "tool-postgres",
+ "version": "1.2026-12-25",
+ "seq": 1,
+ "kind": "academic",
+ "title": "PostgreSQL",
+ "description": "The PostgreSQL database itself. Tables live in memory; it runs without internet.",
+ "source": "PostgreSQL 19.0, built to WebAssembly by PGlite 0.6.4 (electric-sql)",
+ "licence": "PostgreSQL Licence; Apache-2.0",
+ "homepage": "https://pglite.dev",
+ "attribution": "PostgreSQL by the PostgreSQL Global Development Group; PGlite by Electric DB Limited.",
+ "app": {
+  "minCode": 57
+ },
+ "files": [
+  {
+   "path": "initdb.wasm",
+   "sha256": "e2e7561c575ed5793539246d8198235fa98a6354ab5aef085fc1243973bb6a77",
+   "bytes": 300672,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/tool-postgres-1/initdb.wasm"
+  },
+  {
+   "path": "licences.txt",
+   "sha256": "0594a3946098dc435594d8208d6a41c25fe8d67438bdc6145ae54c99bf14aa2b",
+   "bytes": 11582,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/tool-postgres-1/licences.txt"
+  },
+  {
+   "path": "pglite.data",
+   "sha256": "d0ca4ee004aeab5364855938f85e7d0e8a11c49edc612e0491e15158dc982e75",
+   "bytes": 6339387,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/tool-postgres-1/pglite.data"
+  },
+  {
+   "path": "pglite.wasm",
+   "sha256": "c1a3ac5a4d29723133b4fdff6dc8ea7d0e2754dd3820992ca72a525a35cb7ad8",
+   "bytes": 9468638,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/tool-postgres-1/pglite.wasm"
+  }
+ ]
+}

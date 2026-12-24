@@ -16,8 +16,16 @@ Study packs for the Monster Reads app. The app downloads them when you ask for o
 | [Guide: Commands](guide-commands-1) | 7,600 commands by example, from tldr pages | 1.4 MB | CC BY 4.0 |
 | [Guide: C and C++](guide-cpp-1) | The C++ library by example, C++ since 2011, the C library and Linux calls: 520 pages | 0.7 MB | CC BY 4.0 (own pages), MIT, the notices of the Linux man-pages |
 | [C++](tool-cpp-1) | a real C and C++ compiler that runs on the phone, without internet | 40 MB | Apache-2.0 WITH LLVM-exception; MIT and others for the C library |
+| [R](tool-r-1) | R 4.6 itself, with its plots, data and help pages | 43 MB | GPL-2.0-or-later; LGPL-2.1 and others for its libraries |
+| [Packages for R](tool-rmore-1) | 128 packages: ggplot2, dplyr and the tidyverse, MASS, survival, lme4, caret, car … | 94 MB | each its own: MIT, GPL-2, GPL-3, Apache-2.0 and others |
+| [PostgreSQL](tool-postgres-1) | the PostgreSQL 19 database itself | 16 MB | PostgreSQL Licence; Apache-2.0 |
+| [PHP](tool-php-1) | PHP 8.4 with SQLite and text functions | 8 MB | PHP License 3.01; Apache-2.0 |
+| [Ruby](tool-ruby-1) | Ruby 3.4 with its standard library | 9 MB | Ruby Licence or BSD-2-Clause; MIT |
+| [Linux](tool-linux-1) | a small, whole Linux (Alpine 3.22) with a shell, editors, git and manual pages | 38 MB | GPL-2.0, GPL-3.0, MIT, BSD and others |
 
 For learning, not for diagnosis.
+
+The languages, the database and Linux were made by others; each folder has a `licences.txt` that names every part, its licence in full and where its source is.
 
 ## Where the 3D models come from
 

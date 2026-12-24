@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "id": "tool-php",
+ "version": "1.2026-12-25",
+ "seq": 1,
+ "kind": "academic",
+ "title": "PHP",
+ "description": "PHP 8.4 with SQLite and text functions. It runs without internet.",
+ "source": "PHP 8.4.1 (php.net), built to WebAssembly by php-wasm 0.2.0 (Sean Morris)",
+ "licence": "PHP License 3.01; Apache-2.0; BSD-2-Clause and public domain for its libraries",
+ "homepage": "https://github.com/seanmorris/php-wasm",
+ "attribution": "PHP by The PHP Group (this product includes PHP software, freely available from https://www.php.net/software/); php-wasm by Sean Morris; Oniguruma by K. Kosako; SQLite by D. Richard Hipp and others.",
+ "app": {
+  "minCode": 57
+ },
+ "files": [
+  {
+   "path": "licences.txt",
+   "sha256": "307044d23a468cde7cd143585d77b52a44a200b2b58dbb5b76fcba58ba85f64f",
+   "bytes": 14799,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/tool-php-1/licences.txt"
+  },
+  {
+   "path": "php.z",
+   "sha256": "3629b6249f206f4ac244a7ab87d8563a4d08ae72bd92edfc8ae2c3d1494e8c69",
+   "bytes": 3278461,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/tool-php-1/php.z"
+  },
+  {
+   "path": "so/libonig.so",
+   "sha256": "872c0b9e84748d4fe18967717c06ffbe1c994b382a570b1dfa44fb888c8cf924",
+   "bytes": 733835,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/tool-php-1/libonig.so"
+  },
+  {
+   "path": "so/libsqlite3.so",
+   "sha256": "15f9a98286fbac3c9ad74d844aaadd2a421313a77bf98fd286759456c1e4b905",
+   "bytes": 2908686,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/tool-php-1/libsqlite3.so"
+  },
+  {
+   "path": "so/php8.4-mbstring.so",
+   "sha256": "9e5eed8ff7286cd660d75468bcded76d36161917670c766368a2256ae429b418",
+   "bytes": 1415490,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/tool-php-1/php8.4-mbstring.so"
+  },
+  {
+   "path": "so/php8.4-pdo-sqlite.so",
+   "sha256": "86454e12a5d87019b9b00890dc5f2db16ad82d8d34e60eb862f2c775ddafdee2",
+   "bytes": 46984,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/tool-php-1/php8.4-pdo-sqlite.so"
+  },
+  {
+   "path": "so/php8.4-sqlite.so",
+   "sha256": "e9a0b127b4be0ec4fae7b9bf1b9961824ba0346836cae9806327ba5de0cf1255",
+   "bytes": 81441,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/tool-php-1/php8.4-sqlite.so"
+  }
+ ]
+}

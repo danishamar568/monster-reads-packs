@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "id": "tool-ruby",
+ "version": "1.2026-12-25",
+ "seq": 1,
+ "kind": "academic",
+ "title": "Ruby",
+ "description": "Ruby 3.4 with its standard library. It runs without internet.",
+ "source": "Ruby 3.4.1 (ruby-lang.org), built to WebAssembly by ruby.wasm 2.10.1 (the Ruby project)",
+ "licence": "Ruby Licence or BSD-2-Clause; MIT",
+ "homepage": "https://github.com/ruby/ruby.wasm",
+ "attribution": "Ruby by Yukihiro Matsumoto and others; ruby.wasm by Yuta Saito and others. The licences of all its parts stand in licences.txt.",
+ "app": {
+  "minCode": 57
+ },
+ "files": [
+  {
+   "path": "licences.txt",
+   "sha256": "fa603501259152592d3de699c9585fb300dd2796df48693fb715e3aecd3d8dc9",
+   "bytes": 52438,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/tool-ruby-1/licences.txt"
+  },
+  {
+   "path": "ruby.z",
+   "sha256": "1dfe664e09b8b979a819adc00f109ed94b54e92d9436e959576267a6ae1a8fdd",
+   "bytes": 8951111,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/tool-ruby-1/ruby.z"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "id": "tool-linux",
+ "version": "1.2026-12-25",
+ "seq": 1,
+ "kind": "academic",
+ "title": "Linux",
+ "description": "A small, whole Linux with a real shell, editors, git and manual pages. It has no internet and reaches nothing of the phone.",
+ "source": "Alpine Linux 3.22 (alpinelinux.org), 96 packages; v86 0.5.494 (copy/v86); SeaBIOS 1.16.3",
+ "licence": "GPL-2.0, GPL-3.0, MIT, BSD and others, each part its own; v86 BSD-2-Clause; SeaBIOS LGPL-3.0",
+ "homepage": "https://alpinelinux.org",
+ "attribution": "Alpine Linux and the authors of its packages; the Linux kernel by Linus Torvalds and others; v86 by Fabian Hemmer and others; SeaBIOS by Kevin O’Connor and others. Each part is named with its licence in licences.txt.",
+ "app": {
+  "minCode": 57
+ },
+ "files": [
+  {
+   "path": "bios.bin",
+   "sha256": "9dc0e3a5ffc57f7377f645ff365edce8389f21a96f24322797c14d557e9350e3",
+   "bytes": 131072,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/tool-linux-1/bios.bin"
+  },
+  {
+   "path": "licences.txt",
+   "sha256": "5c7b3c3a05f0941a05476dcb46e6f0a0463f0824646762b31513d0376e378f31",
+   "bytes": 108753,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/tool-linux-1/licences.txt"
+  },
+  {
+   "path": "state.z",
+   "sha256": "622de380d1088eae6f1aff8d8dc9748b2d7e9d1a00eff713aadb50c6cbd2ae32",
+   "bytes": 37156123,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/tool-linux-1/state.z"
+  },
+  {
+   "path": "v86.z",
+   "sha256": "5f35151725bd3bbc5d516aa27f506af46f8107d3ab6926dd97e968baa1763bb6",
+   "bytes": 377894,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/tool-linux-1/v86.z"
+  },
+  {
+   "path": "vgabios.bin",
+   "sha256": "2dfbbf5d577581c16fec1070058c8fb2b69ecf0c9e147d11db5561aa0437d048",
+   "bytes": 39424,
+   "url": "https://raw.githubusercontent.com/danishamar568/monster-reads-packs/main/tool-linux-1/vgabios.bin"
+  }
+ ]
+}
